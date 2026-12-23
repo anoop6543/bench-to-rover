@@ -2,9 +2,6 @@
 
 **One kit. One ladder of projects.** Start with an Arduino blink on the desk and climb to a Wi‑Fi rover driven from a phone — using only the parts already in the box.
 
-Repo slug (for GitHub): `bench-to-rover`  
-Local folder may still be named `RasPiProj`; rename the remote when you push.
-
 ---
 
 ## What this is
